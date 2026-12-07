@@ -5,7 +5,7 @@
 import {
   EMAIL_BRAND_TOKENS as T,
   EMAIL_FONT_STACK,
-} from "./tokens";
+} from "./tokens.js";
 
 export interface EmailFooterProps {
   /** One line per entry: company name, address, why the recipient got this email. */

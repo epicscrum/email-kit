@@ -7,12 +7,12 @@ import type { ReactNode } from "react";
 import {
   EMAIL_BRAND_TOKENS as T,
   EMAIL_FONT_STACK,
-} from "./tokens";
+} from "./tokens.js";
 import {
   getContrastTextColor,
   isValidHexColor,
   safeEmailHref,
-} from "./email-safe.helpers";
+} from "./email-safe.helpers.js";
 
 export interface EmailCTAProps {
   href: string;

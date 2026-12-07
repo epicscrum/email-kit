@@ -9,7 +9,7 @@ import {
   EMAIL_BRAND_TOKENS as T,
   EMAIL_CONTENT_WIDTH,
   EMAIL_FONT_STACK,
-} from "./tokens";
+} from "./tokens.js";
 
 export interface EmailContainerProps {
   /** Document title (shown by some clients). */

@@ -4,11 +4,11 @@
 import {
   EMAIL_BRAND_TOKENS as T,
   EMAIL_FONT_STACK,
-} from "./tokens";
+} from "./tokens.js";
 import {
   getContrastTextColor,
   isValidHexColor,
-} from "./email-safe.helpers";
+} from "./email-safe.helpers.js";
 
 export interface EmailHeaderProps {
   /** Sender or product name shown in the bar. */
