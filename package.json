@@ -17,7 +17,8 @@
       "types": "./dist/types/render-email.d.ts",
       "import": "./dist/esm/render-email.js",
       "require": "./dist/cjs/render-email.js"
-    }
+    },
+    "./package.json": "./package.json"
   },
   "files": [
     "dist",
@@ -47,7 +48,8 @@
     "smoke": "node -e \"import('./dist/esm/index.js')\""
   },
   "publishConfig": {
-    "access": "public"
+    "access": "public",
+    "provenance": true
   },
   "repository": {
     "type": "git",
