@@ -56,5 +56,5 @@
     "url": "git+https://github.com/epicscrum/email-kit.git"
   },
   "author": "Colin Cullis",
-  "license": "UNLICENSED"
+  "license": "MIT"
 }
